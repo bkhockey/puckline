@@ -1,22 +1,5 @@
 {
-  "updatedAt": "Nov 29 11:58 UTC",
-  "count": 2,
-  "players": [
-    {
-      "id": 8476853,
-      "name": "Morgan Rielly",
-      "team": "TOR",
-      "pos": "D",
-      "gp": 975,
-      "points": 563
-    },
-    {
-      "id": 8483565,
-      "name": "Nick Blankenburg",
-      "team": "TOR",
-      "pos": "D",
-      "gp": 182,
-      "points": 59
-    }
-  ]
+  "updatedAt": "Nov 29 13:15 UTC",
+  "count": 0,
+  "players": []
 }
